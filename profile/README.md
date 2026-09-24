@@ -1,4 +1,5 @@
-<img width="500" height="500" alt="The (1)" src="https://github.com/user-attachments/assets/224549c7-3649-4058-8c1c-3bdb7ed10629" />
+<img width="4000" height="4000" alt="632711158-6ef8eb64-5ca4-4f19-908e-b746acc7dec1" src="https://github.com/user-attachments/assets/a0fbe68a-f699-408b-819a-c54c6b8a17de" />
+
 
 # NextFerret : The Arvor Project Division
 
